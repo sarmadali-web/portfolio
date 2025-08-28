@@ -38,8 +38,8 @@ const projects = [
     title: "Portfolio Website",
     description: "Personal portfolio with smooth animations and responsive design.",
     tech: ["React", "Tailwind", "Framer Motion"],
-    demo: "#",
-    github: "#",
+    demo: "https://portfolio-umber-ten-34.vercel.app/",
+    github: "https://github.com/sarmadali-web/portfolio.git",
     image: "/projects/portfolio.png",
   },
   {
